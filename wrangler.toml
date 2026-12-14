@@ -1,0 +1,5 @@
+name = "khoobi3"
+main = "src/server.js"
+compatibility_date = "2026-12-14"
+
+compatibility_flags = ["nodejs_compat"]
